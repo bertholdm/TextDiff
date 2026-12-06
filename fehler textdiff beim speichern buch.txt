@@ -1,0 +1,23 @@
+calibre, version 9.9.0
+FEHLER: Unbehandelter Ausnahmefehler: <b>AttributeError</b>:'NoneType' object has no attribute 'strip'
+
+calibre 9.9  embedded-python: True
+Windows-10-10.0.19045-SP0 Windows ('64bit', 'WindowsPE')
+('Windows', '10', '10.0.19045')
+Python 3.14.5
+Windows: ('10', '10.0.19045', 'SP0', 'Multiprocessor Free')
+Interface language: de
+EXE path: C:\Program Files\Calibre2\calibre.exe
+Successfully initialized third party plugins: Action Chains (1, 20, 10) && DNB_DE (3, 2, 5) && DNB_DE_2 (1, 0, 0) && EpubMerge (3, 2, 0) && Extract ISBN (1, 6, 6) && Extract People Other Metadata (1, 0, 0) && Find Duplicates (1, 10, 10) && Generate Cover (2, 3, 7) && Google Book Search (GBS) (1, 0, 0) && Grand Comics Database (GCD) (1, 0, 0) && Highlights to Obsidian (1, 4, 1) && ISFDB3 (1, 4, 13) && ISFDB4 (1, 0, 0) && Library Codes - SRU (2, 0, 4) && LibraryThing Match (0, 2, 5) && Mass Search-Replace (1, 8, 7) && Metadata Sources Preview (1, 0, 1) && NASA STI Repository (1, 0, 2) && OCRthisPDF (1, 0, 0) && OpenLibraryPlus (1, 3, 0) && Perrypedia (1, 10, 3) && SF-Leihbuch (1, 0, 2) && Search The Internet (1, 11, 4) && Template Catalog (3, 0, 0) && TextDiff (1, 3, 1) && Wikidata (2, 0, 0) && Zotero Metadata Importer (1, 0, 78)
+Traceback (most recent call last):
+  File "calibre_plugins.textdiff.main", line 1528, in add_book
+  File "calibre\db\cache.py", line 89, in call_func_with_lock
+  File "calibre\db\cache.py", line 2087, in set_metadata
+  File "calibre\db\cache.py", line 2049, in protected_set_field
+  File "calibre\db\cache.py", line 2027, in set_field
+  File "calibre\db\cache.py", line 1753, in set_field
+  File "calibre\db\write.py", line 565, in set_books
+  File "calibre\db\write.py", line 67, in multiple_text
+  File "calibre\db\write.py", line 67, in <genexpr>
+  File "calibre\db\write.py", line 66, in <genexpr>
+AttributeError: 'NoneType' object has no attribute 'strip'

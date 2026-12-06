@@ -1,4 +1,4 @@
-[GUI Plugin] TextDiff - Version 1.3.1 - 09-27-2025
+[GUI Plugin] TextDiff - Version 1.3.2 - 12-06-2026
 
 A Calibre GUI plugin for finding text differences in two book formats.
 
@@ -29,6 +29,8 @@ Limitations:
 
 Version History:
 ----------------
+Version 1.3.2 - 12-06-2026
+- Fixes the escape sequence that gets warned about. It's fixed for Python 2 & 3. (thanks to JSWolf)
 Version 1.3.1 - 09-27-2025
 - Polish translation (thanks to bravosx)
 - Some more character replacings: Three consecutive periods to three dot leader (HORIZONTAL ELLIPSIS).

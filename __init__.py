@@ -7,7 +7,7 @@ import gettext
 from calibre.customize import InterfaceActionBase
 
 __license__ = 'GPL v3'
-__copyright__ = '2022-2023, Michael Detambel <info@michael-detambel.de>'
+__copyright__ = '2022-2023, Michael Detambel <info(at))michael-detambel.de>'
 __docformat__ = 'restructuredtext en'
 
 # Load translations
@@ -43,13 +43,15 @@ class TextDiffBase(InterfaceActionBase):
     platforms = ['windows', 'osx', 'linux']
     minimum_calibre_version = (5, 0, 0)
     author = 'Michael Detambel, <info(at)michael-detambel.de>'
-    version = (1, 3, 1)
-    released = ('09-27-2025')
+    version = (1, 3, 2)
+    released = ('12-06-2026')
 
     # ToDo: Check/convert multiple cols to sequential text
     # ToDo: Kovid says: If you care about speed use the extract_text() function from calibre.db.fts.text
 
     # History
+    # Version 1.3.2 - 12-06-2026
+    # - Fixes the escape sequence that gets warned about. It's fixed for Python 2 & 3. (thanks to JSWolf)
     # Version 1.3.1 - 09-27-2025
     # - Polish translation (thanks to bravosx)
     # - Some more character replacings: Three consecutive periods to three dot leader (HORIZONTAL ELLIPSIS).

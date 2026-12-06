@@ -719,7 +719,7 @@ class TextDiffDialog(QDialog):
         # Useful if you are unsure at which stage of the conversion process a bug is occurring.
         # convert_options = convert_options + ' --debug-pipeline "/calibre-debug"'
         # convert_options = convert_options + ' --no-images'
-        convert_options = convert_options + ' --sr1-search "(?m)^\s*$" --sr1-replace ""'  # For Mac
+        convert_options = convert_options + r' --sr1-search "(?m)^\s*$" --sr1-replace ""'  # For Mac
         # convert_options = convert_options + ' --sr1-search (?m)^\s*$ --sr1-replace ""'
         # if re.match(r'^\s*$', line):
         #     # line is empty (has only the following: \t\n\r and whitespace)
